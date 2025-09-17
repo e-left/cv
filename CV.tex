@@ -1,0 +1,224 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Fotios Alexandridis} \\ \vspace{1pt}
+    \small +306984931934 $|$ \href{mailto:fotisalexandridis2001@gmail.com}{\underline{fotisalexandridis2001@gmail.com}} $|$ 
+    \href{https://www.linkedin.com/in/fotis-alexandridis-b925b4147/}{\underline{linkedin.com/in/Fotios Alexandridis}} $|$
+\href{https://github.com/e-left}{\underline{github.com/e-left}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Panhellenic Exams}{Greece}
+      {Scored 19003 out of 20000 points}{June 2019}
+    \resumeSubheading
+      {Aristotle University of Thessaloniki}{Thessaloniki, Greece}
+      {MEng in Electrical and Computer Engineering, graduaded with honors, grade 8.75/10}{Oct. 2019 -- April 2025}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Engineering Intern}{Sep. 2023 -- Feb 2024}
+      {Tesla}{Athens, Greece}
+      \resumeItemListStart
+        \resumeItem{Contributed in the development of in house tools in MATLAB to aid large scale design of powertrain parts.}
+        \resumeItem{Upscaled existing tools up to 20x.}
+        \resumeItem{Worked in a fast paced environment, collaborated with US, India and China timezones.}
+      \resumeItemListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+
+    \resumeSubheading
+      {Autonomous System Engineer}{July 2021 -- August 2022}
+      {Aristotle University Racing Team Electric \& Driverless}{Thessaloniki, Greece}
+      \resumeItemListStart
+        \resumeItem{Worked on internal mapping systems for an autonomous electrical racecar.}
+        \resumeItem{Was in charge of the onboard linux system, hardware sensor setup \& wiring and simulations.}
+        \resumeItem{Competed in 3 competitions in summer 2022: FSAta, FSAustria, FSEast.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Autonomous EV Scrutineer}{Aug 2023 -- Aug 2023}
+      {Formula Student East}{Hungaroring, Hungary}
+      \resumeItemListStart
+        \resumeItem{Performed safety checks on Formula Student racecars.}
+        \resumeItem{Worked with low \& high voltage electrical systems, and autonomous systems.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Lead Backend Developer}{Nov. 2021 -- Nov. 2022}
+      {CoolSchool}{Thessaloniki, Greece}
+      \resumeItemListStart
+        \resumeItem{Lead backend/reliability engineer, software architect on NodeJS backend CMS developed from scratch.}
+        \resumeItem{Co-developer of React Native Android and iOS mobile App.}
+        \resumeItem{App reached 7th trending on Greek educational Google PlayStore.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Autonomous Racecar State Estimation} $|$ \emph{C++, ROS2, Python, Matlab, Control Systems}}{Sep. 2021 -- Mar. 2022}
+          \resumeItemListStart
+            \resumeItem{Implemented real time robust ROS2 node for racecar state estimation, based on the Extended Kalman Filter.}
+            \resumeItem{Created custom visualization and evaluation scripts to evaluate progress in past data and simulations.}
+            \resumeItem{Contributed in vehicle top speed in unknown track navigation to go from $15 km/h$ to $25 km/h$.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Thesis Work} $|$ \emph{Python, Image Processing, Machine Learning, CARLA Simulator}}{Apr. 2023 -- Apr. 2023}
+          \resumeItemListStart
+            \resumeItem{Titled "Design and development of a low cost end to end autonomous navigation
+system for consumer vehicles".}
+            \resumeItem{Explored different network architectures for autonomous driving with camera data.}
+            \resumeItem{Proposed a novel, low cost methodology to quickly iterate on end to end models for autonomous driving.}
+            \resumeItem{End to end experimental simulator setup, from dataset gathering to model training to real time evaluation.}
+            \resumeItem{Attempted to replicate CommaAI's product, with potential success given present limitations.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+      {\textbf{Distributed Crypto Oracle Microservices} $|$ \emph{Python, AWS, Linux, Redis, Docker, Git}}{Sep. 2022 -- Feb. 2023}
+          \resumeItemListStart
+            \resumeItem{Total processing time $<$ 100ms shared across three microservices, communicating via shared redis instance.}
+            \resumeItem{Ensured 99\% availability of data over a websocket server.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, JavaScript, Typescript, C, C++, SQL, Rust, Go, Java, HTML/CSS, Dart, Swift, Bash, MATLAB} \\
+     \textbf{Frameworks}{: React, Node.js, Flask, Material-UI, FastAPI, Flutter, Express.JS, Next.JS, Mongoose, Hardhat, Fiber, React Native, SwiftUI} \\
+     \textbf{Developer Tools}{: Git, Docker, Kubernetes, Google Cloud Platform, Amazon Web Services (AWS), VS Code, Vim, Heroku, Digital Ocean, Vercel} \\
+     \textbf{Libraries}{: pandas, NumPy, matplotlib, PyTorch, Tensorflow, scikit-learn + numerous others }
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}
