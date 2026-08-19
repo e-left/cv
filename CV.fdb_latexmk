@@ -1,5 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1762182583.23833 "CV.tex" "CV.pdf" "CV" 1762182583.91911 0
+["pdflatex"] 1787122164.92375 "/Users/fotisalexandridis/Documents/cv/CV.tex" "CV.pdf" "CV" 1787122165.32138 0
+  "/Users/fotisalexandridis/Documents/cv/CV.tex" 1787122164.45647 8638 ce8040d3e7cc142abb84365b405f0be2 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmbx10.tfm" 1136768653 1328 c834bbb027764024c09d3d2bf908b5f0 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmbx12.tfm" 1136768653 1324 c910af8c371558dc20f2d7822f66fe64 ""
@@ -85,9 +86,9 @@
   "/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1758143291 5467155 19efa205003f9ecad95fbbaa6ff24da1 ""
   "/usr/local/texlive/2025/texmf-var/web2c/pdftex/pdflatex.fmt" 1758143225 3345739 143658a7082be0280ad4de33ef35d6d4 ""
   "/usr/local/texlive/2025/texmf.cnf" 1741450484 577 418a7058ec8e006d8704f60ecd22c938 ""
-  "CV.aux" 1762182583.8534 711 d776b8cadf0903cda9f4356d8076bd81 "pdflatex"
-  "CV.out" 1762182583.85938 390 8178769a591dae54593be5dc5893bd68 "pdflatex"
-  "CV.tex" 1762182579.09056 8642 37eb5a7b104b21368bccc34d50c57429 ""
+  "CV.aux" 1787122165.28968 711 d776b8cadf0903cda9f4356d8076bd81 "pdflatex"
+  "CV.out" 1787122165.29014 390 8178769a591dae54593be5dc5893bd68 "pdflatex"
+  "CV.tex" 1787122164.45647 8638 ce8040d3e7cc142abb84365b405f0be2 ""
   (generated)
   "CV.aux"
   "CV.log"
